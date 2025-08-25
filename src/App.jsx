@@ -9,9 +9,22 @@ export default function App() {
   })
 
   return (
-    <main style={{maxWidth: 720, margin: '40px auto', padding: '0 16px', fontFamily: 'system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif'}}>
-      <h1 style={{margin: '0 0 12px'}}>Listado de usuarios (React) — con bugs intencionales</h1>
-      <p style={{margin: '0 0 16px', color: '#666'}}>Búsqueda y paginación en servidor (DummyJSON) usando Axios.</p>
+    <main style={{
+      maxWidth: '800px', 
+      margin: '40px auto', 
+      padding: '0 20px', 
+      fontFamily: 'system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif',
+      minHeight: '100vh',
+      width: '100%'
+    }}>
+      <header style={{textAlign: 'center', marginBottom: '32px'}}>
+        <h1 style={{margin: '0 0 12px', fontSize: 'clamp(24px, 5vw, 32px)', color: '#2c3e50'}}>
+          Listado de usuarios (React)
+        </h1>
+        <p style={{margin: '0 0 16px', color: '#666', fontSize: '16px'}}>
+          Búsqueda y paginación optimizada con DummyJSON
+        </p>
+      </header>
 
       <UserList value={filters} onChange={setFilters} />
 
