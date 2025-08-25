@@ -8,7 +8,6 @@ export default function UserList({ value: filters, onChange }) {
   const [loadError, setLoadError] = useState(null)
 
   useEffect(() => {
-    onChange({ ...filters }),
     runSearch()
   }, [filters])
 
