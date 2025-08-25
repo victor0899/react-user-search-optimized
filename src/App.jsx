@@ -21,8 +21,26 @@ export default function App() {
         <h1 style={{margin: '0 0 12px', fontSize: 'clamp(24px, 5vw, 32px)', color: '#2c3e50'}}>
           Listado de usuarios (React)
         </h1>
-        <p style={{margin: '0 0 16px', color: '#666', fontSize: '16px'}}>
+        <p style={{margin: '0 0 8px', color: '#666', fontSize: '16px'}}>
           Búsqueda y paginación optimizada con DummyJSON
+        </p>
+        <p style={{margin: '0 0 16px', color: '#888', fontSize: '14px'}}>
+          Prueba por <a 
+            href="https://github.com/victor0899" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            style={{
+              color: '#3b82f6',
+              textDecoration: 'none',
+              fontWeight: '500',
+              borderBottom: '1px solid transparent',
+              transition: 'border-color 0.2s'
+            }}
+            onMouseEnter={(e) => e.target.style.borderColor = '#3b82f6'}
+            onMouseLeave={(e) => e.target.style.borderColor = 'transparent'}
+          >
+            Victor Rodriguez
+          </a>
         </p>
       </header>
 
